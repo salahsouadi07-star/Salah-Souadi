@@ -1,0 +1,130 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Html project</title>
+
+</head>
+<body>\
+    <img  src="c:\Users\salah\Pictures\screenshots\WhatsApp Image 2026-03-23 at 02.37.33.jpeg"  width="250"  height="200">
+    <img src="c:\Users\salah\html\WhatsApp Image 2026-03-23 at 02.37.33.jpeg" width="1200" height="200">
+    <h2 style="text-align: right"> Annee universitaire 2025-2026</h2>
+    <h1 style="text-align: center;"> Emploi du temps"provisoire" IAIL-S2 <h1></h1>
+
+    <table style="margin: auto;" border="1">
+    <tr>
+        <th style="background-color: rgb(90, 90, 90)">     </th>
+        <th style="background-color: rgb(90, 90, 90)">  9h A 10h30 </th>
+        <th style="background-color: rgb(90, 90, 90)">  10h30 A 12h</th>
+        <th style="background-color: rgb(90, 90, 90)">  12h15 A 13h45</th>
+        <th style="background-color: rgb(92, 92, 92)">  13h45 A 15h15</th>
+        <th style="background-color: rgb(90, 90, 90)">  15h30 A 17h</th>
+        <th style="background-color: rgb(90, 90, 90)">  17h A 18h30</th>
+    </tr>
+
+</tr>
+
+
+
+</tr>
+    <th style="background-color: rgb(90, 90, 90)"> Lundi</th>
+    <td>programmation python 2 <br> <a href="contact.html"> prof M. Laraqui </a><br> Cours - Amphi A</td>
+    <td>Algorithme et<br> programmation C 2<br><a href="contact.html"> ProfH.Ouadani </a> <br> Cours Amphi A</td>
+    <td> </td>
+    <td>Algorithme et <br> programmation C 2<br><span style="color:red">TD/TP Grp1-Salle P2</span> <br> <a href="contact.html"> ProfH.Ouadani</a> </td>
+    <td>programmation python 2<br><span style="color:red">TD/TP Grp3-Salle P2</span><br> <a href="contact.html"> ProfA.Elouardi</a></td>
+    <td>programmation python 2<br><span style="color:red">TD/TP Grp2-Salle P2</span><br><a href="contact.html">ProfA.Elouardi</a></td>
+</tr>
+
+
+
+<tr>
+    <th style="background-color: rgb(90, 90, 90)"> Mardi</th>
+    <td>programmation python 2<br><span style="color:red">TD/TP Grp1-Salle P2</span><br><a href="contact.html">ProfA.Elouardi</a></td>
+    <td> </td>
+    <td>Digital skills &<br>Intelligence artificielle<br>Cours-Amphi A<br><a href="contact.html">Prof A.Elouardi</a> </td>
+    <td>Digital skills &<br>Intelligence artificielle<br>Cours-Amphi A<br><a href="contact.html">Prof A.Elouardi </a></td>
+    <td></td>
+    <td></td>
+</tr>
+
+
+
+<tr>
+    <th style="background-color: rgb(90, 90, 90)"> Mercredi</th>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>Algorithme et<br> programmation C 2<br><span style="color:red">TD/TP Grp2-Salle P2</span><br><a href="contact.html">ProfH.ouadadni</a></td>
+    <td>Algebre 2 <br>TD-AmphiA<br><a href="contact.html">ProfI.Boutaayamo</a></td>
+    <td>Analyse 2 <br>TD-AmphiA<br><a href="contact.html">ProfA.Hadri</a></td>
+</tr> 
+
+
+
+<tr>
+    <th style="background-color: rgb(90, 90, 90)" > Jeudi</th>
+    <td>traitement de signale <br>Cours-Amphi A<br><a href="contact.html">Prof. Azzahhafi</a></td>
+    <td>traitement de signale <br>Cours-Amphi A<br><a href="contact.html">Prof.Azzahhafi</a></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
+
+
+
+<tr>
+    <th style="background-color: rgb(90, 90, 90)"> Vendredie</th>
+    <td>Algebre 2 <br>Cours-Amphi C<br><a href="contact.html">ProfI.Boutaayamo</a></td>
+    <td>Analyse 2 <br>Cours-Amphi C<br><a href="contact.html">ProfA.Hadri</a></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+</tr>
+
+
+
+
+<tr>
+    <th style="background-color: rgb(90, 90, 90)"> Samedi</th>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>programmation Web 1<br><span style="color:red">TD/TP-Grp2</span><br><a href="contact.html">Prof....</a></td>
+    <td>programmation Web 1<br>Cours-Salle P1<br><a href="contact.html">Prof K.Omari</a></td>
+    <td>programmation Web 1<br><span style="color:red">TD/TP-Grp1</span><br><a href="contact.html">Prof K.Omari</a></td>
+</tr>
+
+</body>
+</html>
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Contacter le professeur</title>
+</head>
+<body>
+
+<h2>Envoyer un message au professeur</h2>
+
+<form>
+<label>Nom :</label><br>
+<input type="text" name="nom"><br><br>
+
+<label>Email :</label><br>
+<input type="email" name="email"><br><br>
+
+<label>Message :</label><br>
+<textarea name="message" rows="5" cols="30"></textarea><br><br>
+
+<input type="submit" value="Envoyer">
+</form>
+
+</body>
+</html>
